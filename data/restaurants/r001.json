@@ -1,0 +1,81 @@
+{
+  "id": "r001",
+  "enabled": true,
+  "name": {
+    "zh-TW": "範例小吃",
+    "en": "Example Eatery",
+    "ja": "サンプル食堂",
+    "ko": "예시 식당"
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=大甲+範例小吃",
+  "menu": [
+    {
+      "dish_id": "braised-pork-rice",
+      "enabled": true,
+      "menu_name": {
+        "zh-TW": "黃金滷肉飯",
+        "en": "Golden braised pork rice",
+        "ja": "黄金ルーロー飯",
+        "ko": "골든 루러우판"
+      },
+      "tags": [],
+      "note": {
+        "zh-TW": "附筍絲",
+        "en": "Comes with bamboo shoots",
+        "ja": "タケノコ付き",
+        "ko": "죽순 포함"
+      },
+      "prices": [
+        {
+          "size": "small",
+          "history": [
+            { "date": "2026-06-01", "price": 30, "checked_date": "2026-06-01" },
+            { "date": "2026-12-20", "price": 35, "checked_date": "2026-12-20" }
+          ]
+        },
+        {
+          "size": "large",
+          "history": [
+            { "date": "2026-12-20", "price": 50, "checked_date": "2026-12-20" }
+          ]
+        }
+      ]
+    },
+    {
+      "dish_id": "braised-egg",
+      "enabled": true,
+      "prices": [
+        {
+          "size": "regular",
+          "history": [
+            { "date": "2026-12-20", "price": 15, "checked_date": "2026-12-20" }
+          ]
+        }
+      ]
+    },
+    {
+      "dish_id": "wonton-soup",
+      "enabled": true,
+      "prices": [
+        {
+          "size": "regular",
+          "history": [
+            { "date": "2025-12-01", "price": 40, "checked_date": "2025-12-01" }
+          ]
+        }
+      ]
+    },
+    {
+      "dish_id": "blanched-vegetables",
+      "enabled": true,
+      "prices": [
+        {
+          "size": "regular",
+          "history": [
+            { "date": "2026-12-20", "price": 35, "checked_date": "2026-12-20" }
+          ]
+        }
+      ]
+    }
+  ]
+}
