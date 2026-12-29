@@ -1,0 +1,44 @@
+{
+  "rice": {
+    "zh-TW": "飯類",
+    "en": "Rice",
+    "ja": "ご飯もの",
+    "ko": "밥류",
+    "aliases": ["飯"]
+  },
+  "noodles": {
+    "zh-TW": "麵類",
+    "en": "Noodles",
+    "ja": "麺類",
+    "ko": "면류",
+    "aliases": ["麵"]
+  },
+  "soup": {
+    "zh-TW": "湯類",
+    "en": "Soup",
+    "ja": "スープ",
+    "ko": "탕류",
+    "aliases": ["湯"]
+  },
+  "side": {
+    "zh-TW": "小菜",
+    "en": "Sides",
+    "ja": "サイドメニュー",
+    "ko": "곁들임",
+    "aliases": ["配菜"]
+  },
+  "drink": {
+    "zh-TW": "飲料",
+    "en": "Drinks",
+    "ja": "飲み物",
+    "ko": "음료",
+    "aliases": ["飲品"]
+  },
+  "dessert": {
+    "zh-TW": "甜點",
+    "en": "Desserts",
+    "ja": "デザート",
+    "ko": "디저트",
+    "aliases": ["冰品"]
+  }
+}

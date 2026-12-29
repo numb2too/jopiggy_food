@@ -1,0 +1,68 @@
+{
+  "id": "r002",
+  "enabled": true,
+  "name": {
+    "zh-TW": "範例麵館",
+    "en": "Example Noodle Shop",
+    "ja": "サンプル麺館",
+    "ko": "예시 국수집"
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=大甲+範例麵館",
+  "menu": [
+    {
+      "dish_id": "dry-noodles",
+      "enabled": true,
+      "tags": ["noodles"],
+      "prices": [
+        {
+          "size": "small",
+          "history": [
+            { "date": "2026-11-15", "price": 40, "checked_date": "2026-11-15" }
+          ]
+        },
+        {
+          "size": "large",
+          "history": [
+            { "date": "2026-11-15", "price": 60, "checked_date": "2026-11-15" }
+          ]
+        }
+      ]
+    },
+    {
+      "dish_id": "noodle-soup",
+      "enabled": true,
+      "prices": [
+        {
+          "size": "regular",
+          "history": [
+            { "date": "2026-11-15", "price": 55, "checked_date": "2026-11-15" }
+          ]
+        }
+      ]
+    },
+    {
+      "dish_id": "braised-egg",
+      "enabled": true,
+      "prices": [
+        {
+          "size": "regular",
+          "history": [
+            { "date": "2026-11-15", "price": 15, "checked_date": "2026-11-15" }
+          ]
+        }
+      ]
+    },
+    {
+      "dish_id": "blanched-vegetables",
+      "enabled": false,
+      "prices": [
+        {
+          "size": "regular",
+          "history": [
+            { "date": "2026-11-15", "price": 35, "checked_date": "2026-11-15" }
+          ]
+        }
+      ]
+    }
+  ]
+}

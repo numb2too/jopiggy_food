@@ -1,13 +1,113 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-TW">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hello, World!</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="大甲美食價格搜尋" />
+    <title>大甲美食價格搜尋</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
   </head>
   <body>
-    <main>
-      <h1>Hello, World!</h1>
+    <main id="app" class="app">
+      <header class="app-header">
+        <h1 id="site-title" class="site-title"></h1>
+        <nav id="language-switch" class="language-switch" aria-label="Language"></nav>
+      </header>
+
+      <section class="table-scene" aria-labelledby="site-title">
+        <div class="table-wall" aria-hidden="true"></div>
+        <div class="table-surface" aria-hidden="true"></div>
+
+        <div class="table-objects">
+          <button id="order-slip" class="table-object order-slip" type="button">
+            <span class="slip-paper" aria-hidden="true"></span>
+            <span id="order-slip-label" class="object-label"></span>
+          </button>
+
+          <button
+            id="chopstick-holder"
+            class="table-object chopstick-holder"
+            type="button"
+          >
+            <span class="holder" aria-hidden="true">
+              <span class="chopstick chopstick-one"></span>
+              <span class="chopstick chopstick-two"></span>
+              <span class="holder-body"></span>
+            </span>
+            <span id="chopstick-label" class="object-label"></span>
+            <span id="chopstick-hint" class="object-hint"></span>
+          </button>
+
+          <button id="teacup" class="table-object teacup" type="button">
+            <span class="cup" aria-hidden="true">
+              <span class="cup-saucer"></span>
+              <span class="cup-body"></span>
+              <span class="cup-handle"></span>
+            </span>
+            <span id="teacup-label" class="object-label"></span>
+            <span id="teacup-hint" class="object-hint"></span>
+          </button>
+        </div>
+
+        <button id="open-search" class="search-fab primary-button" type="button"></button>
+      </section>
+
+      <p id="load-error" class="status error" role="alert" hidden></p>
     </main>
+
+    <dialog
+      id="search-dialog"
+      class="search-dialog"
+      aria-labelledby="dialog-title"
+    >
+      <div class="dialog-header">
+        <h2 id="dialog-title" class="dialog-title"></h2>
+        <button id="close-search" class="button close-button" type="button"></button>
+      </div>
+
+      <div class="dialog-content">
+        <nav
+          id="dialog-language-switch"
+          class="language-switch dialog-language-switch"
+          aria-label="Language"
+        ></nav>
+
+        <section class="search-panel" aria-labelledby="search-label">
+          <form id="search-form" class="search-form" role="search">
+            <label id="search-label" class="visually-hidden" for="search-input"></label>
+            <div class="search-row">
+              <input
+                id="search-input"
+                class="search-input"
+                type="search"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <button id="search-button" class="button primary-button" type="submit"></button>
+            </div>
+          </form>
+
+          <div
+            id="tag-buttons"
+            class="tag-buttons"
+            role="group"
+            aria-label="Categories"
+          ></div>
+
+          <label class="unavailable-toggle" for="show-unavailable">
+            <input id="show-unavailable" type="checkbox" />
+            <span id="show-unavailable-label"></span>
+          </label>
+
+          <p id="portion-note" class="portion-note"></p>
+        </section>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <ol id="results" class="results"></ol>
+      </div>
+    </dialog>
+
+    <span id="sr-announce" class="visually-hidden" aria-live="polite"></span>
   </body>
 </html>

@@ -1,0 +1,74 @@
+{
+  "braised-pork-rice": {
+    "zh-TW": "滷肉飯",
+    "en": "Braised pork rice",
+    "ja": "ルーロー飯",
+    "ko": "루러우판",
+    "tags": ["rice"],
+    "aliases": ["魯肉飯", "肉燥飯"]
+  },
+  "dry-noodles": {
+    "zh-TW": "乾麵",
+    "en": "Dry noodles",
+    "ja": "乾麺",
+    "ko": "마른 국수",
+    "tags": ["noodles"],
+    "aliases": ["乾拌麵"]
+  },
+  "noodle-soup": {
+    "zh-TW": "湯麵",
+    "en": "Noodle soup",
+    "ja": "スープ麺",
+    "ko": "국물 국수",
+    "tags": ["noodles"],
+    "aliases": []
+  },
+  "wonton-soup": {
+    "zh-TW": "餛飩湯",
+    "en": "Wonton soup",
+    "ja": "ワンタンスープ",
+    "ko": "훈툰탕",
+    "tags": ["soup"],
+    "aliases": ["扁食湯"]
+  },
+  "braised-egg": {
+    "zh-TW": "滷蛋",
+    "en": "Braised egg",
+    "ja": "煮卵",
+    "ko": "조림 달걀",
+    "tags": ["side"],
+    "aliases": ["魯蛋"]
+  },
+  "blanched-vegetables": {
+    "zh-TW": "燙青菜",
+    "en": "Blanched vegetables",
+    "ja": "茹で野菜",
+    "ko": "데친 채소",
+    "tags": ["side"],
+    "aliases": ["燙菜"]
+  },
+  "shaved-ice": {
+    "zh-TW": "刨冰",
+    "en": "Shaved ice",
+    "ja": "かき氷",
+    "ko": "빙수",
+    "tags": ["dessert"],
+    "aliases": ["挫冰"]
+  },
+  "black-tea": {
+    "zh-TW": "紅茶",
+    "en": "Black tea",
+    "ja": "紅茶",
+    "ko": "홍차",
+    "tags": ["drink"],
+    "aliases": ["古早味紅茶"]
+  },
+  "milk-tea": {
+    "zh-TW": "奶茶",
+    "en": "Milk tea",
+    "ja": "ミルクティー",
+    "ko": "밀크티",
+    "tags": ["drink"],
+    "aliases": []
+  }
+}
